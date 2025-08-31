@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BeautyMart</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; background: #f9f9f9; }
+    header { background: white; padding: 15px; display: flex; justify-content: space-between; align-items: center; box-shadow: 0 2px 5px rgba(0,0,0,0.1);}
+    header h1 { color: #e91e63; margin: 0; }
+    .search { padding: 5px; border-radius: 5px; border: 1px solid #ccc; }
+    .banner { background: #f8bbd0; text-align: center; padding: 50px 20px; }
+    .banner h2 { font-size: 2em; margin: 0 0 10px; }
+    .categories { display: flex; justify-content: center; flex-wrap: wrap; gap: 10px; margin: 20px 0; }
+    .categories button { background: white; border: 1px solid #e91e63; color: #e91e63; padding: 10px 20px; border-radius: 20px; cursor: pointer; }
+    .categories button.active, .categories button:hover { background: #e91e63; color: white; }
+    .products { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 20px; padding: 20px; }
+    .card { background: white; border-radius: 10px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); overflow: hidden; text-align: center; }
+    .card img { width: 100%; height: 150px; object-fit: cover; }
+    .card h3 { margin: 10px 0 5px; }
+    .card p { margin: 5px 0; color: gray; }
+    .price { color: #e91e63; font-weight: bold; }
+    footer { background: #333; color: white; text-align: center; padding: 20px; margin-top: 30px; }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <h1>BeautyMart</h1>
+    <input type="text" class="search" placeholder="Search products...">
+  </header>
+
+  <!-- Hero Banner -->
+  <section class="banner">
+    <h2>Glow Naturally ✨</h2>
+    <p>Discover the best skincare, haircare & beauty essentials</p>
+    <button style="background:#e91e63;color:white;padding:10px 20px;border:none;border-radius:20px;cursor:pointer;">Shop Now</button>
+  </section>
+
+  <!-- Categories -->
+  <div class="categories">
+    <button class="active">All</button>
+    <button>Haircare</button>
+    <button>Skincare</button>
+    <button>Makeup</button>
+    <button>Scrubs</button>
+    <button>Soaps</button>
+  </div>
+
+  <!-- Products -->
+  <main class="products">
+    <div class="card">
+      <img src="https://via.placeholder.com/200" alt="Herbal Shampoo">
+      <h3>Herbal Shampoo</h3>
+      <p>Haircare</p>
+      <p class="price">$12</p>
+    </div>
+    <div class="card">
+      <img src="https://via.placeholder.com/200" alt="Aloe Face Wash">
+      <h3>Aloe Face Wash</h3>
+      <p>Skincare</p>
+      <p class="price">$8</p>
+    </div>
+    <div class="card">
+      <img src="https://via.placeholder.com/200" alt="Organic Soap">
+      <h3>Organic Soap</h3>
+      <p>Soaps</p>
+      <p class="price">$5</p>
+    </div>
+    <div class="card">
+      <img src="https://via.placeholder.com/200" alt="Makeup Kit">
+      <h3>Makeup Kit</h3>
+      <p>Makeup</p>
+      <p class="price">$35</p>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 BeautyMart. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
